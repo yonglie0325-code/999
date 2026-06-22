@@ -1,0 +1,9 @@
+soft rain.mp3
+Creator: giabububaba
+Source: https://freesound.org/people/giabububaba/sounds/539310/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+Local file: rain-soft.mp3
+
+The local MP3 is the high-quality preview provided by Freesound.
+The first 2.9 seconds were removed at MP3 frame boundaries to omit an unwanted opening noise.
